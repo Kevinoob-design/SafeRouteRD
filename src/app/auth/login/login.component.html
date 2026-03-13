@@ -1,0 +1,55 @@
+<div class="login">
+  <div class="login__header">
+    <img src="assets/logo-white.svg" alt="SafeRoutes Guardian" class="login__logo" />
+  </div>
+
+  <div class="login__card">
+    <h1 class="login__title">Login</h1>
+
+    <form [formGroup]="form" (ngSubmit)="onSubmit()" class="login__form">
+      <app-icon-input
+        icon="person"
+        placeholder="Email or Number"
+        type="email"
+        formControlName="email"
+        [showError]="hasError('email')"
+        errorMessage="Enter a valid email">
+      </app-icon-input>
+
+      <app-icon-input
+        icon="lock"
+        placeholder="Password"
+        type="password"
+        formControlName="password"
+        [showError]="hasError('password')"
+        errorMessage="Minimum 6 characters">
+      </app-icon-input>
+
+      <label class="login__terms">
+        <input type="checkbox" formControlName="acceptTerms" />
+        <span>Accept all terms and conditions</span>
+      </label>
+
+      <app-pill-button variant="primary" type="submit" [block]="true" [disabled]="loading">
+        {{ loading ? 'Signing in...' : 'Submit' }}
+      </app-pill-button>
+    </form>
+
+    <a routerLink="/auth/forgot-password" class="login__forgot">Forgot Password?</a>
+  </div>
+
+  <div class="login__footer">
+    <p class="login__switch">
+      Don't have an account?
+      <a routerLink="/auth/sign-up">Sign Up</a>
+    </p>
+    <div class="login__social">
+      <button class="login__social-btn" aria-label="Login with Facebook">
+        <i class="bi bi-facebook"></i>
+      </button>
+      <button class="login__social-btn" aria-label="Login with Google">
+        <i class="bi bi-google"></i>
+      </button>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,77 @@
+// ── SafeRoutes Guardian Design Tokens ──
+
+// Brand colors
+$color-primary: #0d7377;
+$color-primary-dark: #065a5e;
+$color-primary-light: #3a9fa3;
+$color-accent-gold: #d4a843;
+$color-accent-green: #34c759;
+$color-accent-red: #e74c3c;
+
+// Neutrals
+$color-white: #ffffff;
+$color-gray-50: #f8f9fa;
+$color-gray-100: #f1f3f5;
+$color-gray-200: #e9ecef;
+$color-gray-300: #dee2e6;
+$color-gray-400: #ced4da;
+$color-gray-500: #adb5bd;
+$color-gray-600: #6c757d;
+$color-gray-700: #495057;
+$color-gray-800: #343a40;
+$color-gray-900: #212529;
+$color-black: #000000;
+
+// Gradients
+$gradient-primary: linear-gradient(135deg, $color-primary-light 0%, $color-primary 50%, $color-primary-dark 100%);
+$gradient-dark: linear-gradient(180deg, #1a2a3a 0%, #0d1b2a 100%);
+
+// Surfaces
+$surface-card: $color-white;
+$surface-background: $color-gray-50;
+
+// Shadows
+$shadow-card: 0 2px 12px rgba(0, 0, 0, 0.08);
+$shadow-elevated: 0 8px 24px rgba(0, 0, 0, 0.12);
+$shadow-button: 0 4px 12px rgba($color-primary, 0.3);
+
+// Border radius
+$radius-sm: 8px;
+$radius-md: 12px;
+$radius-lg: 20px;
+$radius-pill: 50px;
+$radius-circle: 50%;
+
+// Typography
+$font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+$font-size-xs: 0.75rem;   // 12px
+$font-size-sm: 0.875rem;  // 14px
+$font-size-base: 1rem;    // 16px
+$font-size-md: 1.125rem;  // 18px
+$font-size-lg: 1.25rem;   // 20px
+$font-size-xl: 1.5rem;    // 24px
+$font-size-2xl: 2rem;     // 32px
+$font-weight-regular: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+
+// Spacing scale
+$space-xs: 4px;
+$space-sm: 8px;
+$space-md: 16px;
+$space-lg: 24px;
+$space-xl: 32px;
+$space-2xl: 48px;
+
+// Breakpoints
+$bp-mobile: 480px;
+$bp-tablet: 768px;
+$bp-desktop: 1024px;
+
+// Z-index layers
+$z-drawer: 1000;
+$z-overlay: 900;
+$z-header: 800;
+$z-fab: 700;
+$z-map: 1;

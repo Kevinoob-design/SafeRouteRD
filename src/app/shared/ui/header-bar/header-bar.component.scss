@@ -1,0 +1,33 @@
+@use 'variables' as *;
+
+.header-bar {
+  background: $color-primary;
+  color: $color-white;
+  padding: $space-md;
+  display: flex;
+  align-items: center;
+  gap: $space-sm;
+  min-height: 56px;
+
+  &__back {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: none;
+    border: none;
+    color: $color-white;
+    font-size: $font-size-xl;
+    cursor: pointer;
+    padding: $space-xs;
+  }
+
+  &__icon {
+    font-size: $font-size-lg;
+  }
+
+  &__title {
+    font-size: $font-size-md;
+    font-weight: $font-weight-semibold;
+    flex: 1;
+  }
+}

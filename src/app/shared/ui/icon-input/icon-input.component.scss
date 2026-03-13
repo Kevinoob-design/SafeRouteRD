@@ -1,0 +1,58 @@
+@use 'variables' as *;
+
+.icon-input {
+  display: flex;
+  align-items: center;
+  gap: $space-sm;
+  padding: 12px $space-md;
+  border: 1.5px solid $color-gray-300;
+  border-radius: $radius-pill;
+  background: $color-white;
+  transition: border-color 0.2s;
+
+  &:focus-within { border-color: $color-primary; }
+
+  &--error {
+    border-color: $color-accent-red;
+  }
+
+  &__icon {
+    display: flex;
+    align-items: center;
+    color: $color-primary;
+    font-size: $font-size-lg;
+    flex-shrink: 0;
+  }
+
+  input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: $font-size-base;
+    font-family: $font-family;
+    color: $color-gray-900;
+    background: transparent;
+    min-width: 0;
+
+    &::placeholder { color: $color-gray-500; }
+  }
+
+  &__clear {
+    display: flex;
+    align-items: center;
+    background: none;
+    border: none;
+    color: $color-gray-500;
+    cursor: pointer;
+    font-size: $font-size-lg;
+    padding: 0;
+  }
+
+  &__error {
+    display: block;
+    color: $color-accent-red;
+    font-size: $font-size-xs;
+    margin-top: $space-xs;
+    padding-left: $space-md;
+  }
+}

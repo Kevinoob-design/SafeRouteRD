@@ -1,0 +1,38 @@
+<div class="signup">
+  <div class="signup__header"></div>
+
+  <div class="signup__card">
+    <h1 class="signup__title">Sign Up</h1>
+
+    <form [formGroup]="form" (ngSubmit)="onSubmit()" class="signup__form">
+      <app-icon-input icon="person" placeholder="Full Name" formControlName="fullName"
+        [showError]="hasError('fullName')" errorMessage="Required"></app-icon-input>
+
+      <app-icon-input icon="envelope" placeholder="Email Id" type="email" formControlName="email"
+        [showError]="hasError('email')" errorMessage="Valid email required"></app-icon-input>
+
+      <app-icon-input icon="eye" placeholder="Password" type="password" formControlName="password"
+        [showError]="hasError('password')" errorMessage="Min 6 characters"></app-icon-input>
+
+      <app-icon-input icon="eye-slash" placeholder="Confirm Password" type="password" formControlName="confirmPassword"
+        [showError]="hasError('confirmPassword')" errorMessage="Required"></app-icon-input>
+
+      <app-icon-input icon="telephone" placeholder="Mobile Number" type="tel" formControlName="phone"
+        [showError]="hasError('phone')" errorMessage="Required"></app-icon-input>
+
+      <app-icon-input icon="calendar-event" placeholder="Date of birth" formControlName="dateOfBirth"
+        [showError]="hasError('dateOfBirth')" errorMessage="Required"></app-icon-input>
+
+      <app-icon-input icon="geo-alt" placeholder="Estate & City" formControlName="stateCity"
+        [showError]="hasError('stateCity')" errorMessage="Required"></app-icon-input>
+
+      <app-pill-button variant="primary" type="submit" [block]="true" [disabled]="loading">
+        {{ loading ? 'Creating...' : 'Sign Up' }}
+      </app-pill-button>
+    </form>
+
+    <p class="signup__switch">
+      Already have an account? <a routerLink="/auth/login">Sign In</a>
+    </p>
+  </div>
+</div>

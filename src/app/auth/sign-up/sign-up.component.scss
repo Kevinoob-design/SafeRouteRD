@@ -1,0 +1,42 @@
+@use 'variables' as *;
+
+.signup {
+  min-height: 100dvh;
+  background: $color-gray-900;
+
+  &__header {
+    background: $gradient-primary;
+    height: 100px;
+    border-radius: 0 0 $radius-lg $radius-lg;
+  }
+
+  &__card {
+    background: $color-white;
+    margin: -$space-lg $space-md $space-md;
+    border-radius: $radius-md;
+    box-shadow: $shadow-card;
+    padding: $space-lg;
+  }
+
+  &__title {
+    text-align: center;
+    color: $color-primary;
+    font-size: $font-size-xl;
+    font-weight: $font-weight-bold;
+    margin-bottom: $space-lg;
+  }
+
+  &__form {
+    display: flex;
+    flex-direction: column;
+    gap: $space-md;
+  }
+
+  &__switch {
+    text-align: center;
+    margin-top: $space-md;
+    font-size: $font-size-sm;
+    color: $color-gray-600;
+    a { color: $color-primary; font-weight: $font-weight-semibold; }
+  }
+}

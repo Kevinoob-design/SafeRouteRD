@@ -1,0 +1,118 @@
+@use 'variables' as *;
+
+// ── Responsive Breakpoints (mobile-first) ──
+@mixin tablet {
+  @media (min-width: $bp-tablet) { @content; }
+}
+
+@mixin desktop {
+  @media (min-width: $bp-desktop) { @content; }
+}
+
+// ── Flexbox helpers ──
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin flex-column {
+  display: flex;
+  flex-direction: column;
+}
+
+@mixin flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+// ── Card surface ──
+@mixin card-surface {
+  background: $surface-card;
+  border-radius: $radius-md;
+  box-shadow: $shadow-card;
+}
+
+// ── Teal header bar ──
+@mixin header-bar {
+  background: $color-primary;
+  color: $color-white;
+  padding: $space-md $space-md;
+  display: flex;
+  align-items: center;
+  gap: $space-sm;
+  font-size: $font-size-md;
+  font-weight: $font-weight-semibold;
+}
+
+// ── Pill button base ──
+@mixin pill-button($bg: $color-primary, $fg: $color-white) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: $space-sm $space-lg;
+  border-radius: $radius-pill;
+  background: $bg;
+  color: $fg;
+  font-size: $font-size-base;
+  font-weight: $font-weight-semibold;
+  border: none;
+  cursor: pointer;
+  transition: opacity 0.2s, transform 0.1s;
+
+  &:hover { opacity: 0.9; }
+  &:active { transform: scale(0.97); }
+  &:disabled { opacity: 0.5; cursor: not-allowed; }
+}
+
+// ── Icon input wrapper ──
+@mixin icon-input {
+  display: flex;
+  align-items: center;
+  gap: $space-sm;
+  padding: $space-sm $space-md;
+  border: 1.5px solid $color-gray-300;
+  border-radius: $radius-pill;
+  background: $color-white;
+  transition: border-color 0.2s;
+
+  &:focus-within { border-color: $color-primary; }
+
+  input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: $font-size-base;
+    font-family: $font-family;
+    color: $color-gray-900;
+
+    &::placeholder { color: $color-gray-500; }
+  }
+
+  .input-icon {
+    width: 20px;
+    height: 20px;
+    color: $color-primary;
+    flex-shrink: 0;
+  }
+}
+
+// ── Full-screen layout ──
+@mixin screen-shell {
+  min-height: 100dvh;
+  width: 100%;
+  @include flex-column;
+}
+
+// ── Gradient background ──
+@mixin gradient-bg {
+  background: $gradient-primary;
+}
+
+// ── Truncate text ──
+@mixin text-truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

@@ -1,0 +1,53 @@
+@use 'variables' as *;
+
+.verify {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100dvh;
+  background: $gradient-primary;
+  padding: $space-lg;
+  gap: $space-xl;
+
+  &__title {
+    color: $color-white;
+    font-size: $font-size-xl;
+    font-weight: $font-weight-bold;
+    text-align: center;
+  }
+
+  &__options {
+    display: flex;
+    flex-direction: column;
+    gap: $space-md;
+    width: 100%;
+    max-width: 320px;
+    align-items: center;
+  }
+
+  &__option {
+    width: 100%;
+    padding: 14px;
+    border-radius: $radius-pill;
+    border: 2px solid rgba($color-white, 0.5);
+    background: rgba($color-white, 0.15);
+    color: $color-white;
+    font-size: $font-size-base;
+    font-family: $font-family;
+    cursor: pointer;
+    text-align: center;
+    transition: background 0.2s, border-color 0.2s;
+
+    &--selected {
+      background: rgba($color-white, 0.3);
+      border-color: $color-white;
+    }
+  }
+
+  &__or {
+    color: $color-white;
+    font-size: $font-size-lg;
+    font-weight: $font-weight-bold;
+  }
+}

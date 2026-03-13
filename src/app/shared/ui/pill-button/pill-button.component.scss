@@ -1,0 +1,48 @@
+@use 'variables' as *;
+
+.pill-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: $space-sm;
+  padding: 12px $space-lg;
+  border-radius: $radius-pill;
+  font-size: $font-size-base;
+  font-weight: $font-weight-semibold;
+  font-family: $font-family;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: opacity 0.2s, transform 0.1s, box-shadow 0.2s;
+  min-height: 48px;
+
+  &:hover { opacity: 0.9; }
+  &:active { transform: scale(0.97); }
+  &:disabled { opacity: 0.5; cursor: not-allowed; }
+
+  &--primary {
+    background: $color-primary;
+    color: $color-white;
+    box-shadow: $shadow-button;
+  }
+
+  &--outline {
+    background: transparent;
+    color: $color-primary;
+    border-color: $color-primary;
+  }
+
+  &--danger {
+    background: $color-accent-red;
+    color: $color-white;
+  }
+
+  &--success {
+    background: $color-accent-green;
+    color: $color-white;
+  }
+
+  &--block {
+    display: flex;
+    width: 100%;
+  }
+}

@@ -1,0 +1,112 @@
+@use 'variables' as *;
+
+.login {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+  background: $color-gray-100;
+
+  &__header {
+    background: $gradient-primary;
+    padding: $space-xl $space-md $space-2xl;
+    display: flex;
+    justify-content: center;
+    border-radius: 0 0 $radius-lg $radius-lg;
+  }
+
+  &__logo {
+    width: 60px;
+    height: auto;
+  }
+
+  &__card {
+    background: $color-white;
+    margin: -$space-lg $space-md 0;
+    border-radius: $radius-md;
+    box-shadow: $shadow-card;
+    padding: $space-lg;
+    position: relative;
+    z-index: 1;
+  }
+
+  &__title {
+    text-align: center;
+    color: $color-primary;
+    font-size: $font-size-xl;
+    font-weight: $font-weight-bold;
+    margin-bottom: $space-lg;
+  }
+
+  &__form {
+    display: flex;
+    flex-direction: column;
+    gap: $space-md;
+  }
+
+  &__terms {
+    display: flex;
+    align-items: center;
+    gap: $space-sm;
+    font-size: $font-size-sm;
+    color: $color-gray-700;
+    cursor: pointer;
+
+    input[type='checkbox'] {
+      width: 18px;
+      height: 18px;
+      accent-color: $color-primary;
+    }
+  }
+
+  &__forgot {
+    display: block;
+    text-align: right;
+    margin-top: $space-md;
+    color: $color-accent-red;
+    font-size: $font-size-sm;
+    font-weight: $font-weight-medium;
+  }
+
+  &__footer {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    padding: $space-lg $space-md $space-xl;
+    background: $color-gray-100;
+  }
+
+  &__switch {
+    color: $color-gray-600;
+    font-size: $font-size-sm;
+    margin-bottom: $space-md;
+
+    a {
+      color: $color-primary;
+      font-weight: $font-weight-semibold;
+    }
+  }
+
+  &__social {
+    display: flex;
+    gap: $space-md;
+  }
+
+  &__social-btn {
+    width: 48px;
+    height: 48px;
+    border-radius: $radius-circle;
+    background: $color-primary;
+    color: $color-white;
+    border: none;
+    font-size: $font-size-lg;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.2s;
+
+    &:hover { opacity: 0.85; }
+  }
+}

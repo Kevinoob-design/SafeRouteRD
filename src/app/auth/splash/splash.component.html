@@ -1,0 +1,17 @@
+<div class="splash" [class.splash--dark]="currentSlide >= 2" (click)="skip()">
+  <div class="splash__logo">
+    <img
+      [src]="currentSlide < 2 ? 'assets/logo-color.svg' : 'assets/logo-white.svg'"
+      alt="SafeRoutes Guardian"
+      class="splash__logo-img"
+    />
+  </div>
+
+  <div class="splash__dots">
+    <span
+      *ngFor="let dot of [0, 1, 2]"
+      class="splash__dot"
+      [class.splash__dot--active]="dot === currentSlide">
+    </span>
+  </div>
+</div>
